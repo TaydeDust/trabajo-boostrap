@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pista Sur | Parking de aeropuerto</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- Cabecera basada en la plantilla Headers de Bootstrap -->
+    <header class="contenedor d-flex flex-wrap justify-content-between align-items-center py-3 border-bottom">
+        <a class="marca" href="index.html"><span class="logo">↗</span>Pista Sur</a>
+        <nav>
+            <ul class="nav">
+                <li class="nav-item"><a class="nav-link" href="#tarifas">Tarifas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#reserva">Reserva</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor px-3">
+        <!-- Portada: usamos columnas y una imagen para presentar la web -->
+        <section class="portada row align-items-center my-4">
+            <div class="col-md-6 p-4 p-lg-5">
+                <p class="text-uppercase fw-bold">Aeropuerto de Málaga · AGP</p>
+                <h1>Tu coche seguro mientras vuelas.</h1>
+                <p>Reserva tu plaza de parking de forma sencilla y viaja con tranquilidad.</p>
+                <a class="boton d-inline-block mt-2" href="#tarifas">Ver tarifas</a>
+            </div>
+            <div class="col-md-6 p-0">
+                <img src="aerodromo.svg" alt="Ilustración de una pista de aeropuerto">
+            </div>
+        </section>
+
+        <section id="tarifas" class="py-4">
+            <h2 class="titulo-seccion">Nuestras tarifas</h2>
+            <p>Elige el aparcamiento que mejor se adapte a tu viaje.</p>
+            <!-- Tarjetas basada en la plantilla Pricing de Bootstrap -->
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <article class="tarjeta p-4 h-100">
+                        <h3>Exterior</h3>
+                        <p>Al aire libre, a 12 minutos de la terminal.</p>
+                        <p class="precio">6 € <small class="fs-6">/ día</small></p>
+                        <a class="boton" href="#reserva">Elegir</a>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="tarjeta p-4 h-100">
+                        <h3>Cubierta</h3>
+                        <p>Tu vehículo protegido del sol y la lluvia.</p>
+                        <p class="precio">9 € <small class="fs-6">/ día</small></p>
+                        <a class="boton" href="#reserva">Elegir</a>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="tarjeta p-4 h-100">
+                        <h3>Terminal</h3>
+                        <p>La opción más cercana a la terminal.</p>
+                        <p class="precio">14 € <small class="fs-6">/ día</small></p>
+                        <a class="boton" href="#reserva">Elegir</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-4">
+            <h2 class="titulo-seccion">Comparación de servicios</h2>
+            <div class="table-responsive">
+                <table class="table tabla table-striped">
+                    <thead>
+                        <tr><th>Servicio</th><th>Exterior</th><th>Cubierta</th><th>Terminal</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th>Acceso 24 horas</th><td>Sí</td><td>Sí</td><td>Sí</td></tr>
+                        <tr><th>Parking cubierto</th><td>No</td><td>Sí</td><td>Sí</td></tr>
+                        <tr><th>Tiempo a pie</th><td>12 min</td><td>6 min</td><td>2 min</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="reserva" class="py-4">
+            <h2 class="titulo-seccion">Datos de la reserva</h2>
+            <p>Rellena los datos de ejemplo para preparar tu viaje.</p>
+            <!-- Formulario basado en la plantilla Checkout de Bootstrap -->
+            <form action="pago.html">
+                <h3 class="h5 mb-3">Datos del parking y del vehículo</h3>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label" for="entrada">Fecha de entrada</label>
+                        <input class="form-control" type="date" id="entrada">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="salida">Fecha de salida</label>
+                        <input class="form-control" type="date" id="salida">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="matricula">Matrícula</label>
+                        <input class="form-control" type="text" id="matricula" placeholder="1234 ABC">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="zona">Tipo de parking</label>
+                        <select class="form-select" id="zona">
+                            <option>Exterior</option><option>Cubierta</option><option>Terminal</option>
+                        </select>
+                    </div>
+                </div>
+
+                <hr class="my-4">
+                <h3 class="h5 mb-3">Datos del pasajero</h3>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label" for="nombre">Nombre y apellidos</label>
+                        <input class="form-control" type="text" id="nombre" placeholder="Nombre completo">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="correo">Correo electrónico</label>
+                        <input class="form-control" type="email" id="correo" placeholder="correo@ejemplo.com">
+                    </div>
+                </div>
+
+                <hr class="my-4">
+                <h3 class="h5 mb-3">Datos del vuelo y del avión</h3>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label class="form-label" for="vuelo">Número de vuelo</label>
+                        <input class="form-control" type="text" id="vuelo" placeholder="VY2110">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label" for="destino">Destino</label>
+                        <input class="form-control" type="text" id="destino" placeholder="Barcelona">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label" for="compania">Compañía aérea</label>
+                        <input class="form-control" type="text" id="compania" placeholder="Vueling">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="fecha-vuelo">Fecha y hora del vuelo</label>
+                        <input class="form-control" type="datetime-local" id="fecha-vuelo">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="avion">Modelo de avión</label>
+                        <input class="form-control" type="text" id="avion" placeholder="Airbus A320">
+                    </div>
+                </div>
+                <a class="boton d-inline-block mt-4" href="pago.html">Continuar</a>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pie de página sencillo basado en Sticky Footer -->
+    <footer class="contenedor d-flex justify-content-between flex-wrap py-4 mt-4">
+        <strong>Pista Sur</strong><span>Proyecto académico · Málaga</span>
+    </footer>
+</body>
+</html>

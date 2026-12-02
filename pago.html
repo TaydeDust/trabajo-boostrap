@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pago | Pista Sur</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="contenedor d-flex justify-content-between align-items-center py-3 border-bottom">
+        <a class="marca" href="index.html"><span class="logo">↗</span>Pista Sur</a>
+        <a class="nav-link" href="index.html">Volver</a>
+    </header>
+    <main class="contenedor px-3 py-5">
+        <h1 class="titulo-seccion">Resumen de la reserva</h1>
+        <p>Esta página es una simulación visual del último paso de la reserva.</p>
+        <div class="row g-4">
+            <section class="col-md-7">
+                <div class="resumen">
+                    <h2 class="h4">Método de pago</h2>
+                    <div class="form-check my-3">
+                        <input class="form-check-input" type="radio" name="pago" id="tarjeta">
+                        <label class="form-check-label" for="tarjeta">Tarjeta bancaria (simulación)</label>
+                    </div>
+                    <div class="form-check my-3">
+                        <input class="form-check-input" type="radio" name="pago" id="bizum">
+                        <label class="form-check-label" for="bizum">Bizum (simulación)</label>
+                    </div>
+                    <p class="text-muted">No se realiza ningún cobro real.</p>
+                    <a class="boton d-inline-block" href="index.html">Finalizar</a>
+                </div>
+            </section>
+            <aside class="col-md-5">
+                <div class="resumen">
+                    <h2 class="h4">Tu reserva</h2>
+                    <p>Parking de aeropuerto de Málaga</p>
+                    <p>Plaza seleccionada: <strong>Exterior</strong></p>
+                    <p>Precio orientativo: <strong>6 € / día</strong></p>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <footer class="contenedor d-flex justify-content-between flex-wrap py-4 mt-4">
+        <strong>Pista Sur</strong><span>Proyecto académico · Málaga</span>
+    </footer>
+</body>
+</html>

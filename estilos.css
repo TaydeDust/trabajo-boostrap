@@ -1,0 +1,99 @@
+/* Estilos propios de Pista Sur */
+body {
+    background-color: #f4f6ef;
+    color: #263b30;
+    font-family: Arial, sans-serif;
+}
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+}
+.marca {
+    color: #263b30;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+.logo {
+    display: inline-block;
+    background: #315b43;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 8px;
+    margin-right: 8px;
+}
+.nav-link {
+    color: #263b30;
+    font-weight: bold;
+}
+.nav-link:hover {
+    color: #56805d;
+}
+.portada {
+    background: #e4eadc;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.portada h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+.portada img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.boton {
+    background: #315b43;
+    color: white;
+    border: 0;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+.boton:hover {
+    background: #203d2c;
+    color: white;
+}
+.titulo-seccion {
+    color: #315b43;
+    font-weight: bold;
+}
+.tarjeta {
+    border: 1px solid #cbd4c7;
+    border-radius: 12px;
+    background: white;
+}
+.tarjeta .precio {
+    color: #315b43;
+    font-size: 2rem;
+    font-weight: bold;
+}
+.tarjeta:hover {
+    border-color: #315b43;
+}
+.tabla th {
+    background: #e4eadc;
+}
+.tabla td, .tabla th {
+    padding: 12px;
+    border-bottom: 1px solid #cbd4c7;
+}
+form, .resumen {
+    background: white;
+    border: 1px solid #cbd4c7;
+    border-radius: 12px;
+    padding: 20px;
+}
+.form-label {
+    font-weight: bold;
+}
+footer {
+    border-top: 1px solid #cbd4c7;
+    color: #647267;
+}
+@media (max-width: 600px) {
+    .portada h1 {
+        font-size: 2.2rem;
+    }
+}
