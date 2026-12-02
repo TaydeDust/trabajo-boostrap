@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -8,41 +9,96 @@
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
+
+    <!-- Cabecera -->
     <header class="contenedor d-flex justify-content-between align-items-center py-3 border-bottom">
-        <a class="marca" href="index.html"><span class="logo">↗</span>Pista Sur</a>
+        <a class="marca" href="index.html">
+            <span class="logo">↗</span>Pista Sur
+        </a>
         <a class="nav-link" href="index.html">Volver</a>
     </header>
+
+    <!-- Contenido principal -->
     <main class="contenedor px-3 py-5">
+
         <h1 class="titulo-seccion">Resumen de la reserva</h1>
         <p>Esta página es una simulación visual del último paso de la reserva.</p>
+
         <div class="row g-4">
-            <section class="col-md-7">
-                <div class="resumen">
+
+            <!-- Elemento 1: Método de pago -->
+            <section class="col-md-4">
+                <div class="resumen h-100">
                     <h2 class="h4">Método de pago</h2>
+
                     <div class="form-check my-3">
-                        <input class="form-check-input" type="radio" name="pago" id="tarjeta">
-                        <label class="form-check-label" for="tarjeta">Tarjeta bancaria (simulación)</label>
+                        <input class="form-check-input" type="radio" name="pago" id="tarjeta" checked>
+                        <label class="form-check-label" for="tarjeta">
+                            Tarjeta bancaria
+                        </label>
                     </div>
+
                     <div class="form-check my-3">
                         <input class="form-check-input" type="radio" name="pago" id="bizum">
-                        <label class="form-check-label" for="bizum">Bizum (simulación)</label>
+                        <label class="form-check-label" for="bizum">
+                            Bizum (simulación)
+                        </label>
                     </div>
-                    <p class="text-muted">No se realiza ningún cobro real.</p>
-                    <a class="boton d-inline-block" href="index.html">Finalizar</a>
                 </div>
             </section>
-            <aside class="col-md-5">
-                <div class="resumen">
+
+            <!-- Elemento 2: Datos de la tarjeta -->
+            <section class="col-md-4">
+                <div class="resumen h-100">
+                    <h2 class="h4">Datos de la tarjeta</h2>
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="titular" class="form-label">Nombre del titular</label>
+                            <input type="text" class="form-control" id="titular" placeholder="Nombre y apellidos">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="numero" class="form-label">Número de tarjeta</label>
+                            <input type="text" class="form-control" id="numero" placeholder="1234 5678 9012 3456">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="caducidad" class="form-label">Fecha de caducidad</label>
+                            <input type="text" class="form-control" id="caducidad" placeholder="MM/AA">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="cvv" class="form-label">CVV</label>
+                            <input type="password" class="form-control" id="cvv" placeholder="123">
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Elemento 3: Resumen de la reserva -->
+            <aside class="col-md-4">
+                <div class="resumen h-100">
                     <h2 class="h4">Tu reserva</h2>
+
                     <p>Parking de aeropuerto de Málaga</p>
                     <p>Plaza seleccionada: <strong>Exterior</strong></p>
                     <p>Precio orientativo: <strong>6 € / día</strong></p>
+
+                    <p class="text-muted">No se realiza ningún cobro real.</p>
+
+                    <a class="boton d-inline-block" href="index.html">Finalizar</a>
                 </div>
             </aside>
+
         </div>
     </main>
+
+    <!-- Pie de página -->
     <footer class="contenedor d-flex justify-content-between flex-wrap py-4 mt-4">
-        <strong>Pista Sur</strong><span>Proyecto académico · Málaga</span>
+        <strong>Pista Sur</strong>
+        <span>DAW · Málaga</span>
     </footer>
+
 </body>
 </html>
