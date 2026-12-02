@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
     <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
     <!-- Cabecera basada en la plantilla Headers de Bootstrap -->
     <header class="contenedor d-flex flex-wrap justify-content-between align-items-center py-3 border-bottom">
@@ -36,7 +38,7 @@
         <section id="tarifas" class="py-4">
             <h2 class="titulo-seccion">Nuestras tarifas</h2>
             <p>Elige el aparcamiento que mejor se adapte a tu viaje.</p>
-            <!-- Tarjetas basada en la plantilla Pricing de Bootstrap -->
+            <!-- Tarjetas basado en la plantilla Pricing de Bootstrap -->
             <div class="row g-3">
                 <div class="col-md-4">
                     <article class="tarjeta p-4 h-100">
@@ -70,12 +72,32 @@
             <div class="table-responsive">
                 <table class="table tabla table-striped">
                     <thead>
-                        <tr><th>Servicio</th><th>Exterior</th><th>Cubierta</th><th>Terminal</th></tr>
+                        <tr>
+                            <th>Servicio</th>
+                            <th>Exterior</th>
+                            <th>Cubierta</th>
+                            <th>Terminal</th>
+                        </tr>
                     </thead>
                     <tbody>
-                        <tr><th>Acceso 24 horas</th><td>Sí</td><td>Sí</td><td>Sí</td></tr>
-                        <tr><th>Parking cubierto</th><td>No</td><td>Sí</td><td>Sí</td></tr>
-                        <tr><th>Tiempo a pie</th><td>12 min</td><td>6 min</td><td>2 min</td></tr>
+                        <tr>
+                            <th>Acceso 24 horas</th>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                        </tr>
+                        <tr>
+                            <th>Parking cubierto</th>
+                            <td>No</td>
+                            <td>Sí</td>
+                            <td>Sí</td>
+                        </tr>
+                        <tr>
+                            <th>Tiempo a pie</th>
+                            <td>12 min</td>
+                            <td>6 min</td>
+                            <td>2 min</td>
+                        </tr>
                     </tbody>
                 </table>
             </div>
@@ -103,7 +125,9 @@
                     <div class="col-md-6">
                         <label class="form-label" for="zona">Tipo de parking</label>
                         <select class="form-select" id="zona">
-                            <option>Exterior</option><option>Cubierta</option><option>Terminal</option>
+                            <option>Exterior</option>
+                            <option>Cubierta</option>
+                            <option>Terminal</option>
                         </select>
                     </div>
                 </div>
@@ -150,9 +174,10 @@
         </section>
     </main>
 
-    <!-- Pie de página sencillo basado en Sticky Footer -->
+    <!-- Pie de página sencillo inspirado en Sticky Footer -->
     <footer class="contenedor d-flex justify-content-between flex-wrap py-4 mt-4">
-        <strong>Pista Sur</strong><span>Proyecto académico · Málaga</span>
+        <strong>Pista Sur</strong><span>DAW · Málaga</span>
     </footer>
 </body>
+
 </html>
